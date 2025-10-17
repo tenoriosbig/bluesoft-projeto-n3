@@ -19,3 +19,32 @@ public class CalculadoraDescontos {
         double valorFinal = valorCompra;
         int numParcelas = 1;
         String descricaoPagamento = "";        
+
+        // 2. Switch para cálculo
+        switch(opcao) {
+            case 1:
+                valorFinal = valorCompra * 0.9;
+                descricaoPagamento = "À vista em dinheiro/PIX (10% de desconto)";
+                break;
+            case 2:
+                valorFinal = valorCompra * 0.95;
+                descricaoPagamento = "À vista no cartão de crédito (5% de desconto)";
+                break;
+            case 3:
+                valorFinal = valorCompra;
+                numParcelas = 2;
+                descricaoPagamento = "2x no cartão (sem juros)";
+                break;
+            case 4:
+                valorFinal = valorCompra * 1.1;
+                descricaoPagamento = "Parcelamento com juros de 10%";
+                // Validação do número de parcelas
+                do {
+                    System.out.print("Digite a quantidade de parcelas (3 a 10): ");
+                    numParcelas = sc.nextInt();
+                } while (numParcelas < 3 || numParcelas > 10);
+                break;
+            default:
+                System.out.println("Opção inválida!");
+                return;
+        }        
