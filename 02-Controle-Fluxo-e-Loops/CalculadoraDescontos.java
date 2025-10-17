@@ -47,4 +47,11 @@ public class CalculadoraDescontos {
             default:
                 System.out.println("Opção inválida!");
                 return;
-        }        
+        }       
+                // 3. Exibição do resumo
+        System.out.println("\n--- Resumo da Compra ---");
+        System.out.println("Valor inicial da compra: R$ " + valorCompra);
+        System.out.println("Opção de pagamento: " + descricaoPagamento);
+        System.out.println("Valor final a pagar: R$ " + valorFinal);
+        
+        
