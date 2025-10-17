@@ -15,3 +15,7 @@ public class CalculadoraDescontos {
         System.out.println("4 - Em 3x ou mais no cartão");
 
         int opcao = sc.nextInt();
+
+        double valorFinal = valorCompra;
+        int numParcelas = 1;
+        String descricaoPagamento = "";        
