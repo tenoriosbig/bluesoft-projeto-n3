@@ -54,4 +54,14 @@ public class CalculadoraDescontos {
         System.out.println("Opção de pagamento: " + descricaoPagamento);
         System.out.println("Valor final a pagar: R$ " + valorFinal);
         
-        
+                if(opcao == 3 || opcao == 4) {
+            double valorParcela = valorFinal / numParcelas;
+            System.out.println("Detalhamento das parcelas:");
+            for(int i = 1; i <= numParcelas; i++) {
+                System.out.println("Parcela %d: R$ " + i + valorParcela);
+            }
+        }
+
+        sc.close();
+    }
+}
