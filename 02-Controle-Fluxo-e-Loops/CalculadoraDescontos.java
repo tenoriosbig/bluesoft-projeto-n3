@@ -58,7 +58,7 @@ public class CalculadoraDescontos {
             double valorParcela = valorFinal / numParcelas;
             System.out.println("Detalhamento das parcelas:");
             for(int i = 1; i <= numParcelas; i++) {
-                System.out.println("Parcela %d: R$ " + i + valorParcela);
+                System.out.printf("Parcela %d: R$ %.2f%n" , i , valorParcela);
             }
         }
 
